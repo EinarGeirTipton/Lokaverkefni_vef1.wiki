@@ -10,7 +10,7 @@
 7) Lokafrágangur 
 
 ## Dagbók
-11.nóvember 
+11.nóvember Setti upp Git 
 
 
 ## Hvernig gengur verkáætlunin eftir
