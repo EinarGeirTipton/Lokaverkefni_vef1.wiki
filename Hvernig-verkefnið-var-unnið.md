@@ -10,8 +10,8 @@
 7) Lokafrágangur 
 
 ## Dagbók
-11.nóvember Setti upp Git 
-
+22.nóvember Setti upp Git aðgang.
+10.desember 2017 - Kláraði allt annað
 
 ## Hvernig gengur verkáætlunin eftir
 Áætlun gekk ekki nóg vel eftir. Var mikið af vinnu unnin á síðustu stundu, rétt fyrir skil.
